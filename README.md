@@ -265,9 +265,3 @@ When a domain sign-in or resource access fails, I work from the bottom of the st
 - Creating a least-privilege test user and delegating sign-in rights through local groups
 - Elevating from a standard user session without ending it
 
-## 7. Next Steps
-
-- Practice Active Directory backup and restore
-- Link Group Policy objects and troubleshoot them with `gpresult`
-- Build a small certificate authority to see how certificates fit into authentication
-- Write the findings from these four labs into a quick-reference troubleshooting guide
